@@ -47,6 +47,9 @@ def write(path,value):
     tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_text(json.dumps(value,sort_keys=True,allow_nan=False),encoding='utf-8');os.replace(tmp,path)
 
 def collect(root,universe,now,*,fetcher=fetch_history):
+    # Fail before spending provider calls when reviewed membership has expired.
+    from rotation_stock_automation import preflight
+    preflight(universe,now)
     root=Path(root);day=last_completed_session(now)
     symbols={'SPY',*universe['funds']}
     for fund in universe['funds'].values():symbols.update(s['symbol'] for s in fund['stocks'])
