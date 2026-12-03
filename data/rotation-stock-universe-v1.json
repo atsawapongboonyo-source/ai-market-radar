@@ -1,402 +1,402 @@
 {
-  "version": "issuer-20261021-v2",
+  "version": "issuer-20261203-6d160fe4",
   "selection": "top5_by_issuer_weight; bounded research subset, not all constituents",
   "funds": {
     "SPY": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:06.582889+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:34.556634+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx",
-      "source_sha256": "3dfb682cee8802e3c1810b8fdfbb60027dbbfefee2571f83eb74ea7469cce261",
+      "source_sha256": "ec1aece0e9936c6f04a893828a52d6c0828c7fe508092c82ad6cc7b3fe32ba17",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 503,
       "stocks": [
         {
-          "symbol": "NVDA",
-          "weight_pct": 7.927084
+          "symbol": "AAPL",
+          "weight_pct": 8.014595
         },
         {
-          "symbol": "AAPL",
-          "weight_pct": 7.551917
+          "symbol": "NVDA",
+          "weight_pct": 5.919235
         },
         {
           "symbol": "MSFT",
-          "weight_pct": 5.977343
+          "weight_pct": 5.520762
         },
         {
           "symbol": "AMZN",
-          "weight_pct": 3.886853
+          "weight_pct": 4.028654
         },
         {
           "symbol": "GOOGL",
-          "weight_pct": 3.047316
+          "weight_pct": 2.752764
         }
       ]
     },
     "XLK": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:06.581064+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:34.648625+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlk.xlsx",
-      "source_sha256": "5b2dc9bf64bbf6367d83b20c2f361fc8db180f0995427841c46baffa2177a3fd",
+      "source_sha256": "b6cb80a477fdb6fbb04ff7c0bcfea07e110536fbd4469aad97f141358e3df155",
       "kind": "VERIFIED_HOLDINGS",
-      "holdings_count": 75,
+      "holdings_count": 76,
       "stocks": [
         {
-          "symbol": "NVDA",
-          "weight_pct": 15.453773
+          "symbol": "AAPL",
+          "weight_pct": 16.885747
         },
         {
-          "symbol": "AAPL",
-          "weight_pct": 14.722357
+          "symbol": "NVDA",
+          "weight_pct": 12.471146
         },
         {
           "symbol": "MSFT",
-          "weight_pct": 11.653554
+          "weight_pct": 11.631638
         },
         {
           "symbol": "AVGO",
-          "weight_pct": 4.682502
+          "weight_pct": 5.358357
         },
         {
           "symbol": "AMD",
-          "weight_pct": 4.677198
+          "weight_pct": 4.514571
         }
       ]
     },
     "XLF": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:06.475949+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:34.570318+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlf.xlsx",
-      "source_sha256": "a13f1a3b9cdd12a19513690577a6f5f46ceb07a9d02f641edafa8db503f53f61",
+      "source_sha256": "762f06ad14bd08b85fa8590604301c104fb60bdda807a526b0bc0285c8a8c096",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 76,
       "stocks": [
         {
           "symbol": "BRK.B",
-          "weight_pct": 12.768757
+          "weight_pct": 13.36266
         },
         {
           "symbol": "JPM",
-          "weight_pct": 11.420627
+          "weight_pct": 10.774791
         },
         {
           "symbol": "V",
-          "weight_pct": 8.844742
+          "weight_pct": 9.056976
         },
         {
           "symbol": "MA",
-          "weight_pct": 6.420457
+          "weight_pct": 6.688718
         },
         {
           "symbol": "BAC",
-          "weight_pct": 4.221322
+          "weight_pct": 3.960826
         }
       ]
     },
     "XLE": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:06.551534+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:34.630087+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xle.xlsx",
-      "source_sha256": "29816989cb3642165f317a3d87fbc4ecc081191b0aa58216c7fb57cf9025f422",
+      "source_sha256": "0a9f7252578f74c1f0183ecdad9ac03dd73f3ac4512d44d27af159c5bca99cc6",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 21,
       "stocks": [
         {
           "symbol": "XOM",
-          "weight_pct": 23.915003
+          "weight_pct": 23.403677
         },
         {
           "symbol": "CVX",
-          "weight_pct": 18.019343
+          "weight_pct": 18.463015
         },
         {
           "symbol": "COP",
-          "weight_pct": 7.09231
-        },
-        {
-          "symbol": "MPC",
-          "weight_pct": 5.111427
+          "weight_pct": 7.357616
         },
         {
           "symbol": "PSX",
-          "weight_pct": 4.802302
+          "weight_pct": 4.461872
+        },
+        {
+          "symbol": "MPC",
+          "weight_pct": 4.411439
         }
       ]
     },
     "XLV": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:13.851476+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:39.005212+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlv.xlsx",
-      "source_sha256": "3a520bc8fd833eb9bb7f3ee4a15abf496b5da9c6a9c0f19b0ad98d6acbd9d568",
+      "source_sha256": "96dca3f19f792af0dc0fc35feea621a22ec552156340f2c52f8b10ac8a8fc398",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 60,
       "stocks": [
         {
           "symbol": "LLY",
-          "weight_pct": 15.570298
+          "weight_pct": 16.819002
         },
         {
           "symbol": "JNJ",
-          "weight_pct": 9.59534
+          "weight_pct": 9.778688
         },
         {
           "symbol": "ABBV",
-          "weight_pct": 7.836962
-        },
-        {
-          "symbol": "UNH",
-          "weight_pct": 5.729755
+          "weight_pct": 7.683539
         },
         {
           "symbol": "MRK",
-          "weight_pct": 5.55949
+          "weight_pct": 5.314197
+        },
+        {
+          "symbol": "UNH",
+          "weight_pct": 4.803975
         }
       ]
     },
     "XLI": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:13.929951+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:39.077067+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xli.xlsx",
-      "source_sha256": "9929d7454dc3cd3d4a8fca7f5108613013fd02dd7e0ba2f78f547397d9ef1b8a",
+      "source_sha256": "96c0254cb3f0931597acd3386ca1d20bb02ef4e390e7001fc390a32123d6bf84",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 83,
       "stocks": [
         {
-          "symbol": "CAT",
-          "weight_pct": 6.291105
+          "symbol": "GE",
+          "weight_pct": 6.479156
         },
         {
-          "symbol": "GE",
-          "weight_pct": 6.090237
+          "symbol": "CAT",
+          "weight_pct": 5.025496
         },
         {
           "symbol": "RTX",
-          "weight_pct": 4.882481
+          "weight_pct": 4.999905
         },
         {
           "symbol": "GEV",
-          "weight_pct": 4.562514
+          "weight_pct": 3.961622
         },
         {
           "symbol": "UNP",
-          "weight_pct": 3.215529
+          "weight_pct": 3.331871
         }
       ]
     },
     "XLY": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:13.901047+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:39.071024+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xly.xlsx",
-      "source_sha256": "f48c6d6d072b807dc9b55ccac099de25c74e3b18f127a7e0ee528170b751681f",
+      "source_sha256": "55949882413321a83757842dec7971d0acd9ded1c7e74835e155d9847a1b173c",
       "kind": "VERIFIED_HOLDINGS",
-      "holdings_count": 47,
+      "holdings_count": 48,
       "stocks": [
         {
           "symbol": "AMZN",
-          "weight_pct": 23.451869
+          "weight_pct": 22.077764
         },
         {
           "symbol": "TSLA",
-          "weight_pct": 17.444751
+          "weight_pct": 18.93706
         },
         {
           "symbol": "HD",
-          "weight_pct": 5.196382
-        },
-        {
-          "symbol": "TJX",
-          "weight_pct": 4.315534
+          "weight_pct": 5.608045
         },
         {
           "symbol": "MCD",
-          "weight_pct": 4.224532
+          "weight_pct": 4.454208
+        },
+        {
+          "symbol": "TJX",
+          "weight_pct": 3.758127
         }
       ]
     },
     "XLP": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:13.926503+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:39.060402+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlp.xlsx",
-      "source_sha256": "3b3b0913ca34e7f55d5030044661435d04efac99dcfc67ffda0e613992230cf4",
+      "source_sha256": "34696ddbf4a760718295f20a4ac3796594eea5e897cdb3739d9022e19d10db7b",
       "kind": "VERIFIED_HOLDINGS",
-      "holdings_count": 34,
+      "holdings_count": 33,
       "stocks": [
         {
           "symbol": "WMT",
-          "weight_pct": 10.968678
+          "weight_pct": 11.410197
         },
         {
           "symbol": "COST",
-          "weight_pct": 9.154416
+          "weight_pct": 9.603059
         },
         {
           "symbol": "PG",
-          "weight_pct": 7.600285
+          "weight_pct": 8.038917
         },
         {
           "symbol": "KO",
-          "weight_pct": 7.500919
+          "weight_pct": 7.316585
         },
         {
           "symbol": "PM",
-          "weight_pct": 6.497527
+          "weight_pct": 5.632349
         }
       ]
     },
     "XLB": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:21.228829+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:48.475237+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlb.xlsx",
-      "source_sha256": "b49b247be825e69f8f69fc2708b3846be390995ba25ebc9494aed06e41d2bc5c",
+      "source_sha256": "08f9b4b7ab69f6dbcf7d8684877e4d5ebe9cfaec5f5c1cefbdff330b40535ca7",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 24,
       "stocks": [
         {
           "symbol": "LIN",
-          "weight_pct": 13.045049
+          "weight_pct": 13.399731
         },
         {
           "symbol": "NEM",
-          "weight_pct": 6.989357
+          "weight_pct": 6.202873
         },
         {
-          "symbol": "FCX",
-          "weight_pct": 5.630105
+          "symbol": "VMC",
+          "weight_pct": 5.374895
         },
         {
           "symbol": "ECL",
-          "weight_pct": 4.973332
+          "weight_pct": 5.284434
         },
         {
           "symbol": "SHW",
-          "weight_pct": 4.896412
+          "weight_pct": 5.187849
         }
       ]
     },
     "XLU": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:21.280378+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:48.528934+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlu.xlsx",
-      "source_sha256": "513925b10cfd0a8ac046edbf684f7265275409ad3f952db9d6fd8cef38c43d79",
+      "source_sha256": "23af04465d6e3a445aa0ac210171734f5486e1c11b9e814ec9bc85aabea6f263",
       "kind": "VERIFIED_HOLDINGS",
-      "holdings_count": 31,
+      "holdings_count": 30,
       "stocks": [
         {
           "symbol": "NEE",
-          "weight_pct": 12.529332
+          "weight_pct": 13.085959
         },
         {
           "symbol": "SO",
-          "weight_pct": 7.890757
+          "weight_pct": 7.919476
         },
         {
           "symbol": "DUK",
-          "weight_pct": 7.145571
+          "weight_pct": 7.442204
         },
         {
           "symbol": "CEG",
-          "weight_pct": 6.663627
+          "weight_pct": 6.110587
         },
         {
           "symbol": "AEP",
-          "weight_pct": 5.217094
+          "weight_pct": 5.097838
         }
       ]
     },
     "XLRE": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:21.184054+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:48.520125+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlre.xlsx",
-      "source_sha256": "877f9b1bc8c91cad7f0f52753c3fa664e266dca8915fb7fd20d12c6e198567ab",
+      "source_sha256": "fc6f765307617382c249b70bb11a78a5d96440eba46c458ed45c5b7c0be3a9a9",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 30,
       "stocks": [
         {
           "symbol": "WELL",
-          "weight_pct": 11.640371
+          "weight_pct": 11.593327
         },
         {
           "symbol": "PLD",
-          "weight_pct": 8.156335
+          "weight_pct": 8.092029
         },
         {
           "symbol": "EQIX",
-          "weight_pct": 6.658938
+          "weight_pct": 6.624046
         },
         {
           "symbol": "AMT",
-          "weight_pct": 5.89894
+          "weight_pct": 5.642474
         },
         {
-          "symbol": "PSA",
-          "weight_pct": 4.673148
+          "symbol": "SPG",
+          "weight_pct": 5.085295
         }
       ]
     },
     "XLC": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:17:21.250627+00:00",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:14:48.468152+00:00",
       "source": "https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xlc.xlsx",
-      "source_sha256": "4b338187565373ea3598fc4e6afa4b818a2d07fc089884fc39b6909ddcfb916a",
+      "source_sha256": "c95fdadbc69e73eba451c9d1550c42fc121da0dd09c3ef557f13829f152d4074",
       "kind": "VERIFIED_HOLDINGS",
       "holdings_count": 22,
       "stocks": [
         {
           "symbol": "META",
-          "weight_pct": 22.939341
+          "weight_pct": 20.706118
         },
         {
           "symbol": "GOOGL",
-          "weight_pct": 12.384755
+          "weight_pct": 10.607422
         },
         {
           "symbol": "GOOG",
-          "weight_pct": 9.91482
+          "weight_pct": 8.495598
+        },
+        {
+          "symbol": "APP",
+          "weight_pct": 6.531721
         },
         {
           "symbol": "DIS",
-          "weight_pct": 4.985548
-        },
-        {
-          "symbol": "TTWO",
-          "weight_pct": 4.5998
+          "weight_pct": 5.855603
         }
       ]
     },
     "SOXX": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:46:06.288316+00:00",
       "source": "https://www.ishares.com/us/products/239705/ishares-semiconductor-etf/latest-holdings.csv",
-      "source_sha256": "969673949636e952179e7cccceb792e665aa9538d1d5b8ad79a4151df34a082f",
       "kind": "VERIFIED_HOLDINGS",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:15:49.504993+00:00",
+      "source_sha256": "5aebac1ebed7f98a71d031f5ff1507afd4a11d0ee739f699bcf3fba5dfe45bdd",
       "holdings_count": 30,
       "stocks": [
         {
           "symbol": "AMD",
-          "weight_pct": 9.25
-        },
-        {
-          "symbol": "INTC",
-          "weight_pct": 8.32
-        },
-        {
-          "symbol": "NVDA",
-          "weight_pct": 7.95
-        },
-        {
-          "symbol": "MU",
-          "weight_pct": 7.64
+          "weight_pct": 9.18
         },
         {
           "symbol": "AVGO",
-          "weight_pct": 7.31
+          "weight_pct": 8.6
+        },
+        {
+          "symbol": "MU",
+          "weight_pct": 7.11
+        },
+        {
+          "symbol": "NVDA",
+          "weight_pct": 6.61
+        },
+        {
+          "symbol": "INTC",
+          "weight_pct": 6.51
         }
       ]
     },
     "SMH": {
-      "as_of": "2026-10-19",
-      "known_at": "2026-10-21T08:46:06.288316+00:00",
-      "source": "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/",
-      "source_sha256": "a029a12bcf72520584ac13b6da63deaf00ad72e22629286d5e0aba2091164e8f",
+      "as_of": "2026-12-01",
+      "known_at": "2026-12-03T02:15:49.504993+00:00",
+      "source": "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/holdings/",
+      "source_sha256": "aa9bc500478cb23ff4b28fadad9f45a6391b76df3f83939e8eaad8f14f7b80b1",
       "source_format": "issuer_html_verified_extract",
       "count_scope": "issuer_reported_total_including_non_equity",
       "kind": "VERIFIED_HOLDINGS",
@@ -404,23 +404,23 @@
       "stocks": [
         {
           "symbol": "NVDA",
-          "weight_pct": 20.42
+          "weight_pct": 17.27
         },
         {
           "symbol": "TSM",
-          "weight_pct": 9.45
+          "weight_pct": 9.98
         },
         {
           "symbol": "AVGO",
-          "weight_pct": 5.49
-        },
-        {
-          "symbol": "AMD",
-          "weight_pct": 5.43
+          "weight_pct": 6.6
         },
         {
           "symbol": "TXN",
-          "weight_pct": 4.99
+          "weight_pct": 6.26
+        },
+        {
+          "symbol": "AMD",
+          "weight_pct": 5.49
         }
       ]
     }

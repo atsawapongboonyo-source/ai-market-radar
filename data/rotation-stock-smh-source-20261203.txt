@@ -1,0 +1,10 @@
+Source: https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/holdings/
+Verified from official issuer HTML on 2026-12-03T02:15:49.504993+00:00.
+Daily Holdings (%) as of 12/01/2026
+Total Holdings: 26 (issuer reported total, including non-equity)
+Ticker | % of Net Assets
+NVDA | 17.27
+TSM | 9.98
+AVGO | 6.60
+TXN | 6.26
+AMD | 5.49
